@@ -1,0 +1,1 @@
+Describe here the meaning of each label to set on issues.
