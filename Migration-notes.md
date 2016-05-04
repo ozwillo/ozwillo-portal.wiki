@@ -2,7 +2,9 @@
 
 Before restarting the application, clean up the `sitemap` and `sitemapheader` collections.
 
-In *application.yml*, add the following lines : 
+In *application.yml*, add the following 
+
+    spring.output.ansi.enabled: DETECT
 
     server:
       compression.enabled: true
