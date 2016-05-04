@@ -5,10 +5,10 @@ Before restarting the application, clean up the `sitemap` and `sitemapheader` co
 In *application.yml*, add the following lines : 
 
     server:
-      compression.enabled: true`
+      compression.enabled: true
 
-    # only for 64x64 pngs which should be mostly below 5000B`
-    multipart.max-file-size: 20KB`
+    # only for 64x64 pngs which should be mostly below 5000B
+    multipart.max-file-size: 20KB
 
 # Version 1.43.0
 
