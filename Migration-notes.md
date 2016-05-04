@@ -2,7 +2,7 @@
 
 Before restarting the application, clean up the `sitemap` and `sitemapheader` collections.
 
-In *application.yml*, add the following 
+In *application.yml*, add the following keys :
 
     spring.output.ansi.enabled: DETECT
 
