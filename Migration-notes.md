@@ -1,3 +1,7 @@
+# Version 1.44.0
+
+Before restarting the application, clean up the `sitemap` and `sitemapheader` collections.
+
 # Version 1.43.0
 
 In *application.yml*, apply the following changes : 
