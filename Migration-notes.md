@@ -1,10 +1,14 @@
 # Version 1.48.0 (in development)
 
-In *application.yml*, remove the following keys : 
+In *application.yml* : 
+
+* Remove the following keys : 
 
     application.imageBlacklistTtl
     application.installedStatusTtl
     application.catalogCacheTtl
+
+* Update mail configuration
 
 # Version 1.44.0
 
