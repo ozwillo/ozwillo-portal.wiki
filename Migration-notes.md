@@ -4,9 +4,9 @@ In *application.yml* :
 
 * Remove the following keys : 
 
-    application.imageBlacklistTtl
-    application.installedStatusTtl
-    application.catalogCacheTtl
+>     application.imageBlacklistTtl
+>     application.installedStatusTtl
+>     application.catalogCacheTtl
 
 * Update mail configuration
 
