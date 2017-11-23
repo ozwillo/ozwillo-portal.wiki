@@ -1,4 +1,5 @@
-# Version 1.49.0 
+# Version 1.49.0 (in development)
+
 You should add secret and siteKey in *application.yml* for the reCaptcha Google API
 ```
 // application.yml
@@ -6,7 +7,7 @@ captcha:
   secret: 
   sitekey: 
 ```
-# Version 1.48.0 (in development)
+# Version 1.48.0 (current)
 
 In *application.yml* : 
 
