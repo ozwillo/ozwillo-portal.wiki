@@ -1,3 +1,11 @@
+# Version 1.50.0 (in development)
+
+In *application.yml* :
+
+* Remove the following key : 
+
+>     kernel.maxUserMembershipsPerPage
+
 # Version 1.49.0 (in development)
 
 You should add secret, siteKey and account_uri in *application.yml* for the reCaptcha Google API
