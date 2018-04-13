@@ -1,4 +1,4 @@
-# Version 1.50.0 (in development)
+# Version 1.50.0 (in release candidate)
 
 In *application.yml* :
 
@@ -6,7 +6,9 @@ In *application.yml* :
 
 >     kernel.maxUserMembershipsPerPage
 
-# Version 1.49.0 (in development)
+The page `/my/network` no longer exists and is automatically redirected to `/my/organization`. Please update your links to this page.
+
+# Version 1.49.0 (in production)
 
 You should add secret, siteKey and account_uri in *application.yml* for the reCaptcha Google API
 ```
