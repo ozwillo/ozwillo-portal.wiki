@@ -23,7 +23,7 @@ captcha:
   secret: 
   sitekey: 
 ```
-# Version 1.48.0 (current)
+# Version 1.48.0
 
 In *application.yml* : 
 
