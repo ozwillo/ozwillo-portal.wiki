@@ -6,6 +6,10 @@ In *application.yml* :
 
 >     kernel.maxUserMembershipsPerPage
 
+* Add the following key :
+
+>     application.importPassword
+
 The page `/my/network` no longer exists and is automatically redirected to `/my/organization`. Please update your links to this page.
 
 # Version 1.49.0 (in production)
