@@ -12,7 +12,7 @@ Path in project: `src/main/resources/css/variables.css`
 
 ## How to change the logo ?
 
-`variables.css` contain `--logo-url` parameter to define logo.
+`variables.css` contains `--logo-url` and `--logo-width` parameters to define logo and its width.
 
 Example:
 
