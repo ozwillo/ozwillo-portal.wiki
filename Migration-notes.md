@@ -1,4 +1,4 @@
-# Version 1.50.0 (in release candidate)
+# Version 1.50.0 (current)
 
 In *application.yml* :
 
@@ -6,13 +6,25 @@ In *application.yml* :
 
 >     kernel.maxUserMembershipsPerPage
 
-* Add the following key :
+* Add the following key (used to batch import organizations) :
 
 >     application.importPassword
 
+* Add the FranceConnect keys : 
+
+```
+account_france_connect_uri: ${kernel.account_uri}/a/franceconnect
+kernel_france_connect_uri: ${kernel.base_uri}/a/franceconnect
+france_connect:
+  link_endpoint: ${kernel.account_france_connect_uri}/login
+  unlink_endpoint: ${kernel.account_france_connect_uri}/unlink
+  userinfo_endpoint: ${kernel.kernel_france_connect_uri}/userinfo
+  enabled: false
+```
+
 The page `/my/network` no longer exists and is automatically redirected to `/my/organization`. Please update your links to this page.
 
-# Version 1.49.0 (in production)
+# Version 1.49.0
 
 You should add secret, siteKey and account_uri in *application.yml* for the reCaptcha Google API
 ```
@@ -23,6 +35,7 @@ captcha:
   secret: 
   sitekey: 
 ```
+
 # Version 1.48.0
 
 In *application.yml* : 
