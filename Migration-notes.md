@@ -1,4 +1,10 @@
-# Version 1.50.0 (current)
+# Version 1.51.0 (current)
+
+In *application.yml* :
+
+* Rename the key `spring.http.multipart.max-file-size` to `spring.servlet.multipart.max-file-size` 
+
+# Version 1.50.0
 
 In *application.yml* :
 
