@@ -1,3 +1,9 @@
+# Version 1.52.0
+
+In *application.yml* :
+
+* Add the key `application.error.401` (link to the portal entry point, eg https://portal.ozwillo-preprod.eu/my)
+
 # Version 1.51.0 (current)
 
 In *application.yml* :
