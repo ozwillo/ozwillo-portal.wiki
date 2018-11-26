@@ -1,4 +1,5 @@
-# Version 1.53.0
+# Version 1.54.0
+
 In *application.yml* :
 
 * Create an object `confs` which will contain configuration for the different portal. For example `confs` contain ozwillo portal configuration.
@@ -27,9 +28,15 @@ confs:
 * Don't forget to replace `clientIdHere`, `clientSecretHere` and `googleTagHere` with your values.
 * Remove `opendata` object
 * Remove **web's** keys : `home` , `url_header`, `url_footer`
-* Remove **kernel's** keys : `client_id`, `client_secret`, `callback_uri`, `post_logout_redirect_uri`, `home_uri`
+* Remove **kernel's** keys : `client_id`, `client_secret`, `callback_uri`, `home_uri`
 * Remove **application's** keys : `baseImageUrl`, `defaultIconUrl`, `url`, `error.401`
+* Remove `spring.mail` object
+* Remove `mail` object
+* Remove `captcha` object
 
+# Version 1.53.0
+
+TODO
 
 # Version 1.52.0
 
