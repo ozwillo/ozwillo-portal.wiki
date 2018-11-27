@@ -34,7 +34,7 @@ confs:
 * Remove `mail` object
 * Remove `captcha` object
 
-In your *mongoDB* :
+In your *MongoDB* :
 
 * Remove `sitemap` and `sitemapheader` collections.
 * To add a new theme create a new entry in `style_properties` collection, and add your CSS properties.
