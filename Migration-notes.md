@@ -36,7 +36,7 @@ confs:
 
 ***
 
-In your *MongoDB* :
+In your *MongoDB's* `portal` and `portal_test` :
 
 * Remove `sitemap` and `sitemapheader` collections.
 * To add a new theme create a new entry in `style_properties` collection, and add your CSS properties.
