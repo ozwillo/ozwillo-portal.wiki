@@ -1,4 +1,4 @@
-# Version 1.53.0
+# Version 1.54.0
 
 In *application.yml* :
 
@@ -40,6 +40,10 @@ In your *MongoDB's* `portal` and `portal_test` :
 
 * Remove `sitemap` and `sitemapheader` collections.
 * To add a new theme create a new entry in `style_properties` collection, and add your CSS properties.
+
+# Version 1.53.0
+
+TODO
 
 # Version 1.52.0
 
