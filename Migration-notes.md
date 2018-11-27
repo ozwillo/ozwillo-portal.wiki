@@ -34,6 +34,8 @@ confs:
 * Remove `mail` object
 * Remove `captcha` object
 
+***
+
 In your *MongoDB* :
 
 * Remove `sitemap` and `sitemapheader` collections.
