@@ -2,7 +2,8 @@
 
 In *application.yml* :
 
-* Create an object `confs` which will contain configuration for the different portal. For example `confs` contain ozwillo portal configuration.
+* Create an object `confs` which will contain configuration for the different portal. Don't forget to add a new conf here when you add a **new domain name**, the critical key is `confs.yourWebSite.url`. For example `confs` contains Ozwillo portal configuration :
+
 ```
 confs:
   ozwillo:
@@ -32,7 +33,7 @@ confs:
 * Remove **application's** keys : `baseImageUrl`, `defaultIconUrl`, `url`, `error.401`
 * Remove `spring.mail` object
 * Remove `mail` object
-* Remove `captcha` object
+* Remove `captcha` object 
 
 ***
 
