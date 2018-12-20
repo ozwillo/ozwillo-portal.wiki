@@ -42,6 +42,11 @@ In your *MongoDB's* `portal` and `portal_test` :
 * Remove `sitemap` and `sitemapheader` collections.
 * To add a new theme create a new entry in `style_properties` collection, and add your CSS properties.
 
+***
+
+* Migrate portal app id (`java -cp "/usr/lib/oasis/lib/*" oasis.tools.MigratePortalAppId -c /etc/oasis/oasis.conf`)
+* destroy and recreate Kernel's ES indexes
+
 # Version 1.53.0
 
 No special actions needed.
