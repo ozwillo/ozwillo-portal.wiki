@@ -44,7 +44,7 @@ In your *MongoDB's* `portal` and `portal_test` :
 
 # Version 1.53.0
 
-TODO
+No special actions needed.
 
 # Version 1.52.0
 
