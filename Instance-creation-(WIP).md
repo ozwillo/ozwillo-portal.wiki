@@ -69,18 +69,18 @@ java -cp "/usr/lib/oasis/lib/*" oasis.tools.SetPassword -c /etc/oasis/oasis.conf
 - insert a document in the `services` collection:
 
 ```json
-{    
+{
     "name":"<portal display name>",
-    "provider_id":"<id of providing organization>",
-    "visible":false,
-    "instance_id":"<id of the app_instances document>",
-    "id":"<generated uuid>",
-    "redirect_uris":["https://<portal domain name>/callback"],
-    "post_logout_redirect_uris":["https://<portal domain name>/my"],
-    "modified":NumberLong(<current timestamp in ms>),
-    "status":"NOT_AVAILABLE",
-    "icon":"https://www.ozwillo.com/static/img/logo-oz-short-64x64.png",
-    "portals":["<portal instance id>"]
+    "provider_id":"<id of providing organization>",
+    "visible":false,
+    "instance_id":"<id of the app_instances document>",
+    "id":"<generated uuid>",
+    "redirect_uris":["https://<portal domain name>/callback"],
+    "post_logout_redirect_uris":["https://<portal domain name>/my"],
+    "modified":NumberLong(<current timestamp in ms>),
+    "status":"NOT_AVAILABLE",
+    "icon":"https://www.ozwillo.com/static/img/logo-oz-short-64x64.png",
+    "portals":["<portal instance id>"]
 }
 ```
 
