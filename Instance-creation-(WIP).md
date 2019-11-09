@@ -16,7 +16,31 @@ Mongo :
     - `application_id` *must* be equal to `portal`
     - `id`, `portal_id` need to have same value, they will represent the brandId
 - create a new _service_ which refer to your _app_instance_ through the `instance_id`
-- create a new _brand_info_ object which contain colors of your portal for the login pages
+- create a new _brand_info_ object which contain colors of your portal for the login pages :
+
+```json
+{
+  "brand_id":"<portal instance id>",
+  "main_color":"#2C55A2",
+  "main_color_dark":"#E62984",
+  "text_color":"#FFF",
+  "footer_text_color":"#FFF",
+  "button_text_color":"#FFF",
+  "main_background_color":"#2C55A2",
+  "footer_background_color":"#E62984",
+  "text_color_hover":"#555",
+  "background_color_hover":"#eee",
+  "claim_required_text_color":"#f01d11",
+  "claim_need_auth_text_color":"black",
+  "error_background_color":"#f4511e",
+  "error_text_color":"white",
+  "warning_background_color":"#f0ad4e",
+  "warning_text_color":"white",
+  "success_text_color":"#5cb85c",
+  "portal_base_uri":"https://<portal domain name>/",
+  "mail_from":"<email>"
+}
+```
 
 Kernel source :
 - add logo image in the `oasis-webapp/src/main/resources/oasis-ui/images/logo` with this format : large_[application_id].png, small_[application_id].png
