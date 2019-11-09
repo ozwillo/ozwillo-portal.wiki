@@ -17,7 +17,7 @@ confs:
         url_footer: ${confs.myportal.web.home}/footer.json
     kernel:
       client_id: <portal instance id>
-      client_secret: <portal instance secret>
+      client_secret: <portal instance secret generated some steps below>
       callback_uri: ${confs.myportal.baseUrl}/callback
       post_logout_redirect_uri: ${confs.myportal.baseUrl}/fr/store
       home_uri: ${conf.myportal.baseUrl}
@@ -32,10 +32,40 @@ confs:
 ### Kernel
 
 Mongo :
-- create a _client_secret_ and keep it on your portal config
-- create a new _app_instance_ with some specificity : 
-    - `application_id` *must* be equal to `portal`
-    - `id`, `portal_id` need to have same value, they will represent the brandId
+
+- insert a document in `app_instances` collection with some requirements : 
+    - `application_id` must be equal to `portal`
+    - `id`, `portal_id` must have same value, they will represent the `brandId`
+
+```json
+{
+    "id":"<portal instance id>",
+    "name":"<portal display name>",
+    "provider_id":"<id of providing organization>",
+    "application_id":"portal",
+    "status":"RUNNING",
+    "modified":NumberLong(<current timestamp in ms>),
+    "redirect_uri_validation_disabled":false,
+    "portal_id":"<portal instance id>",
+    "needed_scopes":[{"scope_id":"openid"},{"scope_id":"profile"},{"scope_id":"email"},{"scope_id":"address"},{"scope_id":"phone"},{"scope_id":"datacore"}]
+}
+```
+
+- insert a document in `credentials` collection:
+
+```json
+{
+    "clientType" : "PROVIDER",
+    "id" : "<portal instance id>"
+}
+```
+
+- create a _client_secret_ and keep it on your portal instance configuration:
+
+```shell
+java -cp "/usr/lib/oasis/lib/*" oasis.tools.SetPassword -c /etc/oasis/oasis.conf --type PROVIDER --client-id <portal instance id>
+```
+
 - create a new _service_ which refer to your _app_instance_ through the `instance_id`
 - create a new _brand_info_ object which contain colors of your portal for the login pages :
 
