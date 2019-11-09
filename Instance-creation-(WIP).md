@@ -7,7 +7,7 @@ confs:
   [...]
   my-portal:
     isDefaultConf: false
-    baseUrl: http://<portal domain name>
+    baseUrl: https://<portal domain name>
     baseImageUrl: ${confs.myportal.baseUrl}/media
     defaultIconUrl: ${confs.myportal.baseUrl}/img/noicon.png
     web:
@@ -66,7 +66,24 @@ Mongo :
 java -cp "/usr/lib/oasis/lib/*" oasis.tools.SetPassword -c /etc/oasis/oasis.conf --type PROVIDER --client-id <portal instance id>
 ```
 
-- create a new _service_ which refer to your _app_instance_ through the `instance_id`
+- insert a document in the `services` collection:
+
+```json
+{    
+    "name":"<portal display name>",
+    "provider_id":"<id of providing organization>",
+    "visible":false,
+    "instance_id":"<id of the app_instances document>",
+    "id":"<generated uuid>",
+    "redirect_uris":["https://<portal domain name>/callback"],
+    "post_logout_redirect_uris":["https://<portal domain name>/my"],
+    "modified":NumberLong(<current timestamp in ms>),
+    "status":"NOT_AVAILABLE",
+    "icon":"https://www.ozwillo.com/static/img/logo-oz-short-64x64.png",
+    "portals":["<portal instance id>"]
+}
+```
+
 - create a new _brand_info_ object which contain colors of your portal for the login pages :
 
 ```json
