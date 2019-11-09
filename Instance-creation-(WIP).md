@@ -1,11 +1,32 @@
 ### Portal
 
-```aidl
+- create a new entry in the `confs` map:
+
+```yaml
+confs:
+  [...]
+  my-portal:
+    isDefaultConf: false
+    baseUrl: http://<portal domain name>
+    baseImageUrl: ${confs.myportal.baseUrl}/media
+    defaultIconUrl: ${confs.myportal.baseUrl}/img/noicon.png
+    web:
+      googleTag: UA-111222333-1
+      home: https://www.somewebsite.fr
+      sitemap:
+        url_footer: ${confs.myportal.web.home}/footer.json
     kernel:
-      error_401_uri: ${conf.localhost.baseUrl}/my
+      client_id: <portal instance id>
+      client_secret: <portal instance secret>
+      callback_uri: ${confs.myportal.baseUrl}/callback
+      post_logout_redirect_uri: ${confs.myportal.baseUrl}/fr/store
+      home_uri: ${conf.myportal.baseUrl}
+      error_401_uri: ${conf.myportal.baseUrl}/my
     datacore:
-      adminUserRefreshToken: changeit
+      adminUserRefreshToken: <refresh token for this portal instance>
       nonce: changeit
+    opendata:
+      url: https://opendata.somedomain.fr
 ```
 
 ### Kernel
