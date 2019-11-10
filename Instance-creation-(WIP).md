@@ -29,7 +29,7 @@ confs:
       url: https://opendata.somedomain.fr
 ```
 
-- if needed, customize translations (cf src/main/resources/public/locales)
+- if needed, customize translations (cf https://github.com/ozwillo/ozwillo-portal/wiki/Customize-translations)
 
 Mongo :
 
