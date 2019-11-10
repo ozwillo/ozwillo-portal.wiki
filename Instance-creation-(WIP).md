@@ -29,6 +29,98 @@ confs:
       url: https://opendata.somedomain.fr
 ```
 
+Mongo :
+
+- insert a document in `style_properties` collection:
+
+```
+{
+  "styleProperties": [
+    {
+      "key": "--primary-color",
+      "value": "#0072b4"
+    },
+    {
+      "key": "--secondary-color",
+      "value": "#f59f0e"
+    },
+    {
+      "key": "--tertiary-color",
+      "value": "#FFF"
+    },
+    {
+      "key": "--separator-color",
+      "value": "#CCC"
+    },
+    {
+      "key": "--footer-color",
+      "value": "#EEE"
+    },
+    {
+      "key": "--nav-color",
+      "value": "#FBFBFB"
+    },
+    {
+      "key": "--bg-content-color",
+      "value": "#f4f4f4"
+    },
+    {
+      "key": "--buy-color",
+      "value": "#ff4d37e8"
+    },
+    {
+      "key": "--buy-dark-color",
+      "value": "rgba(150, 0, 42, 1)"
+    },
+    {
+      "key": "--free-color",
+      "value": "#f8ba03"
+    },
+    {
+      "key": "--free-dark-color",
+      "value": "#f69b04"
+    },
+    {
+      "key": "--installed-color",
+      "value": "#43a047"
+    },
+    {
+      "key": "--installed-dark-color",
+      "value": "#2e7d32"
+    },
+    {
+      "key": "--button-primary-color",
+      "value": "#2C55A2"
+    },
+    {
+      "key": "--button-secondary-color",
+      "value": "#FFF"
+    },
+    {
+      "key": "--button-tertiary-color",
+      "value": "#2C55A2"
+    },
+    {
+      "key": "--black-color",
+      "value": "#4c4c4c"
+    },
+    {
+      "key": "--alert-color",
+      "value": "#ff4d37e8"
+    },
+    {
+      "key": "--gray-color",
+      "value": "#e4e4e4"
+    },
+    {
+      "key": "--footer-logo-url",
+      "value": "url('/img/logo-myportal.png')"
+    }
+  ],
+  "website": "myportal"
+}
+```
+
 ### Kernel
 
 Mongo :
