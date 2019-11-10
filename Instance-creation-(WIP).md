@@ -29,6 +29,8 @@ confs:
       url: https://opendata.somedomain.fr
 ```
 
+- if needed, customize translations (cf src/main/resources/public/locales)
+
 Mongo :
 
 - insert a document in `style_properties` collection (cf https://github.com/ozwillo/ozwillo-portal/wiki/Theming for more details):
