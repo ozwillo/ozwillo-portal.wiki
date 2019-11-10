@@ -31,9 +31,9 @@ confs:
 
 Mongo :
 
-- insert a document in `style_properties` collection:
+- insert a document in `style_properties` collection (cf https://github.com/ozwillo/ozwillo-portal/wiki/Theming for more details):
 
-```
+```json
 {
   "styleProperties": [
     {
