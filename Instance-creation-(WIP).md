@@ -5,7 +5,7 @@
 ```yaml
 confs:
   [...]
-  my-portal:
+  myportal:
     isDefaultConf: false
     baseUrl: https://<portal domain name>
     baseImageUrl: ${confs.myportal.baseUrl}/media
@@ -20,8 +20,8 @@ confs:
       client_secret: <portal instance secret generated some steps below>
       callback_uri: ${confs.myportal.baseUrl}/callback
       post_logout_redirect_uri: ${confs.myportal.baseUrl}/fr/store
-      home_uri: ${conf.myportal.baseUrl}
-      error_401_uri: ${conf.myportal.baseUrl}/my
+      home_uri: ${confs.myportal.baseUrl}
+      error_401_uri: ${confs.myportal.baseUrl}/my
     datacore:
       adminUserRefreshToken: <refresh token for this portal instance>
       nonce: changeit
