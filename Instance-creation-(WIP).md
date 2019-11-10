@@ -199,6 +199,7 @@ java -cp "/usr/lib/oasis/lib/*" oasis.tools.SetPassword -c /etc/oasis/oasis.conf
   "warning_background_color":"#f0ad4e",
   "warning_text_color":"white",
   "success_text_color":"#5cb85c",
+  "large_logo":"<url to logo>",
   "portal_base_uri":"https://<portal domain name>/",
   "mail_from":"<email>"
 }
