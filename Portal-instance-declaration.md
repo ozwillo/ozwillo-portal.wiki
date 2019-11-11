@@ -206,4 +206,4 @@ java -cp "/usr/lib/oasis/lib/*" oasis.tools.SetPassword -c /etc/oasis/oasis.conf
 ```
 
 Kernel source :
-- add logo image in the `oasis-webapp/src/main/resources/oasis-ui/images/logo` with this format : large_[application_id].png, small_[application_id].png
+- add a logo image in the `oasis-webapp/src/main/resources/oasis-ui/images/logo` with this format : large_[application_id].png
