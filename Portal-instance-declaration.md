@@ -29,7 +29,9 @@ confs:
       url: https://opendata.somedomain.fr
 ```
 
-- if needed, customize translations (cf https://github.com/ozwillo/ozwillo-portal/wiki/Customize-translations)
+Do not remove the `web.googleTag` key even if it is not used as it prevents app from loading if unset
+
+- generate (and customize if needed) the translations for the new instance (cf https://github.com/ozwillo/ozwillo-portal/wiki/Customize-translations)
 
 Mongo :
 
