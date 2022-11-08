@@ -27,6 +27,26 @@ Example:
 * `--secondary-color: #4c2d62;`
 * `--tertiary-color: #FFF;`
 
+To enrich the design and be able to use different colors for the various pages and elements of the app, more variables related to the colors have been added. We now have different shades of the primary and secondary colors.
+
+Example:
+
+### Dark shades of primary color:
+* `--clr-primary-1: #432855;`
+* `--clr-primary-2: #4e2f63;`
+* `--clr-primary-3: #593672;`
+* `--clr-primary-4: #643c80;`
+
+### Lighter shades of primary color:
+* `--clr-primary-6: #7d5699`
+* `--clr-primary-7: #8c69a5`
+* `--clr-primary-8: #9a7bb0`
+* `--clr-primary-9: #a98ebb;`
+
+Same logic applies for the secondary color.
+This way, we can ensure consistency across different components and be able to use the various shades on different pages and elements.
+
+ 
 ## And more
 * `--bg-content-color`: change background color of each page
 * `--button-primary-color`: change color of border and text for all buttons
