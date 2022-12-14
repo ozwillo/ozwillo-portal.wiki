@@ -46,6 +46,9 @@ Example:
 Same logic applies for the secondary color.
 This way, we can ensure consistency across different components and be able to use the various shades on different pages and elements.
 
+## How to generate various shades of primary and secondary color ?
+In order to custom a specific theme, you need to choose a primary and secondary color that will be your `--clr-primary-5: #xxxxxx;` and `--clr-secondary-5: #xxxxxx;`. Then go visit : https://noeldelgado.github.io/shadowlord/#6e428e , enter your primary and secondary color, and the tool will generate different shades of your custom colors. The objective is to select 8 more shades for each color (4 lighter and 4 darker) and use them in your `variables.css`
+
  
 ## And more
 * `--bg-content-color`: change background color of each page
